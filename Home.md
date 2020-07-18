@@ -21,3 +21,25 @@ Each computer has
 
 To distinguish different computers, adhesive labels with their hostnames/numbers are stuck on the screens (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
+## Software environment
+
+The operating system is CentOS 7.
+
+### software list
+
+* [AstroImageJ](https://www.astro.louisville.edu/software/astroimagej/)
+  * Version: 3.2.0
+  * Launching command: `astroimagej`
+* [Astrometry.net](http://astrometry.net/)
+  * Version: 0.80
+* [CASA](https://casa.nrao.edu/casa_obtaining.shtml)
+  * Version: 5.6.1-8, 5.5.0-149
+  * Users can use a command, `module load`, to load a specific version of CASA. For example, `module load CASA/5.6.1-8`
+* [CARTA] (https://cartavis.github.io/)
+  * Version: 1.3
+  * Launching command: `carta`
+* [CLASS](https://www.iram.fr/IRAMFR/GILDAS/)
+  * 2020apr20a
+  * Launching command: `class`, `greg`
+* [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
+* [Starlink](http://starlink.eao.hawaii.edu/starlink/rsyncStarlink)
