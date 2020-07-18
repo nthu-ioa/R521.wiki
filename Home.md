@@ -39,7 +39,7 @@ The operating system is CentOS 7.
   * Version: 1.3
   * Launching command: `carta`
 * [CLASS](https://www.iram.fr/IRAMFR/GILDAS/)
-  * 2020apr20a
+  * Version: 2020apr20a
   * Launching command: `class`, `greg`
 * [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
 * [Starlink](http://starlink.eao.hawaii.edu/starlink/rsyncStarlink)
