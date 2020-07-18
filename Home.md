@@ -34,7 +34,7 @@ The operating system is CentOS 7.
   * Version: 0.80
 * [CASA](https://casa.nrao.edu/casa_obtaining.shtml)
   * Version: 5.6.1-8, 5.5.0-149
-  * Users can use a command, `module load`, to load a specific version of CASA. For example, `module load CASA/5.6.1-8`
+  * Users can use the command, `module load`, to load a specific version of CASA. For example, `module load CASA/5.6.1-8`
 * [CARTA] (https://cartavis.github.io/)
   * Version: 1.3
   * Launching command: `carta`
