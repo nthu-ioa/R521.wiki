@@ -13,24 +13,51 @@ Each computer has
 * Storage: 500 GB SSD (300 GB for `/home`)
 * 21.5-inch screen
 * Rechargeable wireless keyboard
-![keyboard](keyboard.png)
 * Wireless optical mouse (AA battery)
-![mouse](mouse.png)
 * Available USB ports: 1 USB 3.1 Gen1 Type-A and 1 USB 3.1 Gen1 Type-C
 * Audio ports: 1 headset[+mic] jack (3.5mm TRRS) and 1 microphone input jack (3.5mm TRS)
 
 To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the screens (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
+All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see User Policy):
+| Hostname | IP           | Public account |
+|----------|--------------|----------------|
+| adp00    | 192.168.1.10 | astro00        |
+| adp01    | 192.168.1.11 | astro01        |
+| adp02    | 192.168.1.12 | astro02        |
+| adp03    | 192.168.1.13 | astro03        |
+| adp04    | 192.168.1.14 | astro04        |
+| adp05    | 192.168.1.15 | astro05        |
+| adp06    | 192.168.1.16 | astro06        |
+| adp07    | 192.168.1.17 | astro07        |
+| adp08    | 192.168.1.18 | astro08        |
+| adp09    | 192.168.1.19 | astro09        |
+| adp10    | 192.168.1.20 | astro10        |
+| adp11    | 192.168.1.21 | astro11        |
+| adp12    | 192.168.1.22 | astro12        |
+| adp13    | 192.168.1.23 | astro13        |
+| adp14    | 192.168.1.24 | astro14        |
+| adp15    | 192.168.1.25 | astro15        |
+| adp16    | 192.168.1.26 | astro16        |
+| adp17    | 192.168.1.27 | astro17        |
+| adp18    | 192.168.1.28 | astro18        |
+| adp19    | 192.168.1.29 | astro19        |
+
 ## User Policy
 
 1. Account
-  * Each computer has one public account. The format is "**astroXX**", where "XX" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**". Please contact Sheng-Jun Lin for the passwords.
+  * Each computer has one public account. The format is "**astro??**", where "??" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", and "**adp01**" has "**astro01**". Please contact Sheng-Jun Lin for the passwords.
   * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
 2. Hardware
-  * If you finish running your program and you are going to leave, please (1) turn off the computer, the **POWER** of keyboard and mouse, (2) move the computer, keyboard and mouse back to close to the wall.
-  * 
+  * If you finish running your program and you are going to leave, please (1) turn off the computer, the **POWER** of keyboard and mouse, (2) move the computer, keyboard, and mouse back to close to the wall.
+  * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
+<img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180">
+
+  * If the mouse runs out of power, please replace the AA battery.
+<img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="200">
+
 3. Software
-  * It is possible
+  * It is possible to install or upgrade software, please contact Sheng-Jun Lin.
 
 ## Software Environment
 
