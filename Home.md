@@ -4,20 +4,20 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
 ## Equipment
 
-Twenty desktop computers. Their hostname are **adp00**, **adp01**, **adp02**, ..., **adp19**.
+There are twenty desktop computers. Their hostname are **adp00**, **adp01**, **adp02**, ..., **adp19**.
 
 Each computer has
 
 * CPU: AMD Ryzen 5 3400G with Radeon RX Vega 11 Graphics (4 CPUs with 8 threads, and 11 internal GPUs)
 * RAM: 32 GB
 * Storage: 500 GB SSD (300 GB for `/home`)
-* 21.5-inch screen
+* 21.5-inch monitor
 * Rechargeable wireless keyboard
 * Wireless optical mouse (AA battery)
 * Available USB ports: 1 USB 3.1 Gen1 Type-A and 1 USB 3.1 Gen1 Type-C
 * Audio ports: 1 headset[+mic] jack (3.5mm TRRS) and 1 microphone input jack (3.5mm TRS)
 
-To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the screens (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
+To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the bottom left of each monitor (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
 All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see User Policy):
 | Hostname | IP           | Public account |
@@ -46,10 +46,10 @@ All the computers access the internet through a WiFi router whose SSID is ADP. E
 ## User Policy
 
 1. Account
-  * Each computer has one public account. The format is "**astro??**", where "??" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", and "**adp01**" has "**astro01**". Please contact Sheng-Jun Lin for the passwords.
+  * Each computer has one public account. The format is "**astro##**", where "##" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", "**adp01**" has "**astro01**", and so forth. Please contact Sheng-Jun Lin for the passwords.
   * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
 2. Hardware
-  * If you finish running your program and you are going to leave, please (1) turn off the computer, the **POWER** of keyboard and mouse, (2) move the computer, keyboard, and mouse back to close to the wall.
+  * If you finish running your program and you are going to leave, please (1) turn off the computer, (2) turn off the **POWER** of the keyboard and mouse, and (3) move the computer, keyboard, and mouse back to close to the wall.
   * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
 <img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180">
 
@@ -66,7 +66,7 @@ The operating system is CentOS 7.
 ### Software list
 
 * [Analysis Utilities](https://casaguides.nrao.edu/index.php?title=Analysis_Utilities)
-  * It has been installed into two Python (Anaconda) environments, `py3` and `py2`.
+  * Installed in two Python (Anaconda) environments, `py3` and `py2`.
 * [AstroImageJ](https://www.astro.louisville.edu/software/astroimagej/)
   * Version: 3.2.0
   * Launching command: `astroimagej`
@@ -91,10 +91,10 @@ The operating system is CentOS 7.
   * Installed for the Python package, aplpy.
 * Python
   * Anaconda3-2020.02
-  * Two Python environments has been created, `py3` (Python 3.7) and `py2` (Python 2.7).
+  * Two Python environments have been created, `py3` (Python 3.7) and `py2` (Python 2.7).
   * Default environment is `py3`. Users can see the prefix in the terminal prompt: `(py3) [astro00@adp00 ~]$`
   * Switch to `py2`: `source activate py2`. Switch back to `py3`: `source activate py3`.
-  * For the installed packages, please check `pip list`.
+  * For the installed packages, please check `conda list`.
 * [RADMC-3D](http://www.ita.uni-heidelberg.de/~dullemond/software/radmc-3d/description.html)
   * Version: 0.41
   * Launching command: `radmc3d`
@@ -102,7 +102,11 @@ The operating system is CentOS 7.
 * [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
   * A group of data analysis tools. For example, ds9, Karma, Miriad, TOPCAT, etc.
 * [SExtractor](https://www.astromatic.net/software/sextractor)
-  * Launching commands: `sex`
+  * Launching command: `sex`
 * [Starlink](http://starlink.eao.hawaii.edu/starlink/rsyncStarlink)
   * Users should use `module load` to load Starlink; i.e., `module load Starlink`. However, users cannot unload Starlink because Starlink is activated by a setup script, that makes `module unload` invalid. Users can only open a new terminal to unload Starlink from the environment.
   * Please note that Starlink conflicts with CASA. Don't load both CASA and Starlink at the same time.
+
+# Contact
+
+Sheng-Jun Lin sjlin@gapp.nthu.edu.tw
