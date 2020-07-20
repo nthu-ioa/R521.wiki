@@ -19,7 +19,7 @@ Each computer has
 
 To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the bottom left of each monitor (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
-All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see User Policy):
+All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki/Home/_edit#user-policy)):
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
 | adp00    | 192.168.1.10 | astro00        |
@@ -107,6 +107,6 @@ The operating system is CentOS 7.
   * Users should use `module load` to load Starlink; i.e., `module load Starlink`. However, users cannot unload Starlink because Starlink is activated by a setup script, that makes `module unload` invalid. Users can only open a new terminal to unload Starlink from the environment.
   * Please note that Starlink conflicts with CASA. Don't load both CASA and Starlink at the same time.
 
-# Contact
+## Contact
 
 Sheng-Jun Lin sjlin@gapp.nthu.edu.tw
