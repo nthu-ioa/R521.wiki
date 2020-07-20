@@ -75,7 +75,7 @@ The operating system is CentOS 7.
   * Launching commands: `solve-field`, etc.
 * [CASA](https://casa.nrao.edu/casa_obtaining.shtml)
   * Version: 5.6.1-8, 5.5.0-149
-  * Users should use the command, `module load`/`module unload`, to load/unload a specific version of CASA. For example, `module load CASA/5.6.1-8` and `module unload CASA/5.6.1-8`. Please don't load multiple versions at the same time.
+  * Users should use the commands, `module load`/`module unload`, to load/unload a specific version of CASA. For example, `module load CASA/5.6.1-8` and `module unload CASA/5.6.1-8`. Please don't load multiple versions at the same time.
   * Launching commands: `casa`, `casaviewer`, etc.
 * [CARTA](https://cartavis.github.io/)
   * Version: 1.3
@@ -104,7 +104,7 @@ The operating system is CentOS 7.
 * [SExtractor](https://www.astromatic.net/software/sextractor)
   * Launching command: `sex`
 * [Starlink](http://starlink.eao.hawaii.edu/starlink/rsyncStarlink)
-  * Users should use `module load` to load Starlink; i.e., `module load Starlink`. However, users cannot unload Starlink because Starlink is activated by a setup script, that makes `module unload` invalid. Users can only open a new terminal to unload Starlink from the environment.
+  * Users should use `module load` to load Starlink; i.e., `module load Starlink`. However, users can only open a new terminal to unload Starlink from the environment. It is because Starlink is activated by a setup script, that makes `module unload` invalid. 
   * Please note that Starlink conflicts with CASA. Don't load both CASA and Starlink at the same time.
 
 ## Contact
