@@ -2,6 +2,12 @@
 
 Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
+## Latest News
+
+* adp18's and adp14's keyboards are defective products. adp18's has no response while adp14's produces multiple responses from one key. They needed to be mailed back to the company irocks in Taipei for repairing.
+* Wifi cannot be automatically connected. 
+* Fail2ban setting of adp00 needs to be modified.
+
 ## Equipment
 
 There are twenty desktop computers. Their hostname are **adp00**, **adp01**, **adp02**, ..., **adp19**.
