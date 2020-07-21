@@ -19,7 +19,7 @@ Each computer has
 
 To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the bottom left of each monitor (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
-All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki/Home/_edit#user-policy)):
+All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)):
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
 | adp00    | 192.168.1.10 | astro00        |
