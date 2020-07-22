@@ -7,7 +7,7 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 * adp18's and adp14's keyboards are defective products. adp18's has no response while adp14's produces multiple responses from one key. They needed to be mailed back to the company irocks in Taipei for repairing.
 * adp11's monitor sometimes cannot detect the signal.
 * adp08: "ifdown ifcfg-ADP" doesn't work.
-* adp00~adp07, adp09~adp11: WiFi, hosts, fail2ban, wireless-tools, removing the latest kernel - done.
+* adp00\~adp07, adp09\~adp11: WiFi, hosts, fail2ban, wireless-tools, removing the latest kernel - done.
 * Fail2ban setting of adp00 needs to be modified - done.
 
 ## Equipment
