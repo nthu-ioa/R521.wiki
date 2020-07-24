@@ -69,7 +69,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
     * Every user will have two personal accounts at adp00 and one of the rest computers. The personal account at adp00 is created for the SSH connections from outside of the internal wireless local area network, so please do not permanently store a lot of personal data at adp00. By contrast, the personal account at the other computer is created for storing data, running programs, etc.
 
 2. Hardware
-  * If you finish running your program and you are going to leave, please (1) turn off the **POWER** of the keyboard and mouse, and (2) move the computer, keyboard, and mouse back to close to the wall.
+  * If you finish running your program and you are going to leave R521, please (1) turn off the **POWER** of the keyboard and mouse, and (2) move the computer, keyboard, and mouse back to close to the wall.
   * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
 <img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180">
 
