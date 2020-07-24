@@ -27,9 +27,10 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 ## Internet
 
-* All the computers access the internet through a WiFi router whose SSID is ADP. 
+* All the computers access the internet through a WiFi router whose SSID is ADP. Users cannot connect to any other WiFi APs.
 
 * Each computer has a static IP in the internal local area network (LAN) and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)):
+
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
 | adp00    | 192.168.1.10 | astro00        |
@@ -55,7 +56,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 * The computer adp00 is accessible from the wide area network (WAN), where IP’s are 140.114.\*.\* (the connections outside of NTHU are currently restricted). In NTHU, users can access adp00 through 140.114.94.176. Then users can reach the other computers from adp00. 
 
-* Fail2ban service is running on adp00. If any connection other than 140.114.94.\*, 192.168.1.\* fails to login three times within 10 min, their IP’s will be banned. If your IP gets banned, please contact Sheng-Jun Lin to unban your IP.
+* Fail2ban service is running on adp00. If any connection other than 140.114.94.\*, 192.168.1.\* fails to login three times within 10 min, their IPs will be banned. If your IP gets banned, please contact Sheng-Jun Lin to unban your IP.
 
 ## User Policy
 
