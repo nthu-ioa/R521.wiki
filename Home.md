@@ -27,9 +27,9 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 ## Internet
 
-* All the computers connect to a Wi-Fi network whose SSID is ADP provided by the router at R521. Users cannot connect to any other Wi-Fi access points.
+* All the computers connect to a Wi-Fi network whose SSID is ADP provided by the router at R521. Users cannot connect any other Wi-Fi access points.
 
-* Each computer has a static IP in the internal wireless local area network (WLAN) under ADP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). Users can remotely log in to anyone of the computers with a SSH connection if users also connect to the Wi-Fi network, ADP.
+* Each computer has a static IP in the internal wireless local area network (WLAN) under ADP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). Users can remotely log in to one of these computers with a SSH connection if users also connect to the Wi-Fi network, ADP.
 
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
