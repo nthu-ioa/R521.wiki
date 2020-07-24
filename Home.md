@@ -5,7 +5,7 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 ## Latest News
 
 * adp18's and adp14's keyboards are defective products. adp18's has no response while adp14's produces multiple responses from one key. They needed to be mailed back to the company irocks in Taipei for repairing.
-* adp08: "ifdown ifcfg-ADP" doesn’t work
+* adp08's network setting has not be configured correctly.
 
 ## Equipment
 
