@@ -5,10 +5,7 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 ## Latest News
 
 * adp18's and adp14's keyboards are defective products. adp18's has no response while adp14's produces multiple responses from one key. They needed to be mailed back to the company irocks in Taipei for repairing.
-* adp11's monitor sometimes cannot detect the signal.
-* adp08: "ifdown ifcfg-ADP" doesn't work.
-* adp00\~adp07, adp09\~adp11: WiFi, hosts, fail2ban, wireless-tools, removing the latest kernel - done.
-* Fail2ban setting of adp00 needs to be modified - done.
+* adp08: "ifdown ifcfg-ADP" doesn’t work
 
 ## Equipment
 
@@ -27,7 +24,12 @@ Each computer has
 
 To distinguish different computers, adhesive labels written with hostnames/numbers are stuck on the bottom left of each monitor (e.g., "**adp00**"), wireless keyboards (e.g., "**00**" for adp00), and mouse devices (e.g., "**00**" for adp00).
 
-All the computers access the internet through a WiFi router whose SSID is ADP. Each computer has a static IP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)):
+
+## Internet
+
+* All the computers access the internet through a WiFi router whose SSID is ADP. 
+
+* Each computer has a static IP in the internal local area network (LAN) and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)):
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
 | adp00    | 192.168.1.10 | astro00        |
@@ -50,6 +52,10 @@ All the computers access the internet through a WiFi router whose SSID is ADP. E
 | adp17    | 192.168.1.27 | astro17        |
 | adp18    | 192.168.1.28 | astro18        |
 | adp19    | 192.168.1.29 | astro19        |
+
+* The computer adp00 is accessible from the wide area network (WAN), where IP’s are 140.114.*.* (the connections outside of NTHU are currently restricted). In NTHU, users can access adp00 through 140.114.94.176. Then users can reach the other computers from adp00. 
+
+* Fail2ban service is running on adp00. If any connection other than 140.114.94.*, 192.168.1.* fails to login three times within 10 min, their IP’s will be banned. If your IP gets banned, please contact Sheng-Jun Lin to unban your IP.
 
 ## User Policy
 
