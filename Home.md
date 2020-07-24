@@ -27,9 +27,9 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 ## Internet
 
-* All the computers access the internet through a WiFi router whose SSID is ADP. Users cannot connect to any other WiFi APs.
+* All the computers connect to a Wi-Fi network whose SSID is ADP provided by the router at R521. Users cannot connect to any other Wi-Fi access points.
 
-* Each computer has a static IP in the internal local area network (LAN) and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)):
+* Each computer has a static IP in the internal wireless local area network (WLAN) under ADP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). Users can remotely log in to anyone of the computers with a SSH connection if users also connect to the Wi-Fi network, ADP.
 
 | Hostname | IP           | Public account |
 |----------|--------------|----------------|
@@ -54,17 +54,22 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 | adp18    | 192.168.1.28 | astro18        |
 | adp19    | 192.168.1.29 | astro19        |
 
-* The computer adp00 is accessible from the wide area network (WAN), where IP’s are 140.114.\*.\* (the connections outside of NTHU are currently restricted). In NTHU, users can access adp00 through 140.114.94.176. Then users can reach the other computers from adp00. 
+* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can firstly log in to adp00 and then become able to reach the other computers in the WLAN. 
 
-* Fail2ban service is running on adp00. If any connection other than 140.114.94.\*, 192.168.1.\* fails to login three times within 10 min, their IPs will be banned. If your IP gets banned, please contact Sheng-Jun Lin to unban your IP.
+* Fail2ban service is running on adp00. If any connections from the hosts other than 140.114.94.\*, 192.168.1.\* fail to log in five times within 10 min, their IPs will be banned. If your IP gets banned, please contact Sheng-Jun Lin to unban your IP.
 
 ## User Policy
 
-1. Account
+1. Accounts
   * Each computer has one public account. The format is "**astro##**", where "##" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", "**adp01**" has "**astro01**", and so forth. Please contact Sheng-Jun Lin for the passwords.
   * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
+  * Users can request personal accounts as well. Please contact Sheng-Jun Lin. 
+    * *Please tell me what username you prefer. You are free to choose. 3-8 characters is standard. If you have no preference, it is suggested to use your initials followed by your surname.*
+
+    * Every user will have two personal accounts at adp00 and one of the rest computers. The personal account at adp00 is created for the SSH connections from outside of the internal wireless local area network, so please do not permanently store a lot of personal data at adp00. By contrast, the personal account at the other computer is created for storing data, running programs, etc.
+
 2. Hardware
-  * If you finish running your program and you are going to leave, please (1) turn off the computer, (2) turn off the **POWER** of the keyboard and mouse, and (3) move the computer, keyboard, and mouse back to close to the wall.
+  * If you finish running your program and you are going to leave, please (1) turn off the **POWER** of the keyboard and mouse, and (2) move the computer, keyboard, and mouse back to close to the wall.
   * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
 <img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180">
 
@@ -72,7 +77,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 <img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="200">
 
 3. Software
-  * It is possible to install or upgrade software, please contact Sheng-Jun Lin.
+  * If you would like to install or upgrade software, please contact Sheng-Jun Lin.
 
 ## Software Environment
 
