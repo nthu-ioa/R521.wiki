@@ -63,10 +63,12 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 1. Accounts
   * Each computer has one public account. The format is "**astro##**", where "##" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", "**adp01**" has "**astro01**", and so forth. Please contact Sheng-Jun Lin for the passwords.
   * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
+  <!--
   * Users can request personal accounts as well. Please contact Sheng-Jun Lin. 
     * *Please tell me what username you prefer. You are free to choose. 3-8 characters is standard. If you have no preference, it is suggested to use your initials followed by your surname.*
 
     * Every user will have two personal accounts at adp00 and one of the rest computers. The personal account at adp00 is created for the SSH connections from outside of the internal wireless local area network, so please do not permanently store a lot of personal data at adp00. By contrast, the personal account at the other computer is created for storing data, running programs, etc.
+-->
 
 2. Hardware
   * If you finish running your program and you are going to leave R521, please (1) turn off the **POWER** of the keyboard and mouse, and (2) move the computer, keyboard, and mouse back to close to the wall.
