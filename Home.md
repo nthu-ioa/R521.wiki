@@ -4,8 +4,7 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
 ## Latest News
 
-* adp18's and adp14's keyboards are defective products. adp18's has no response while adp14's produces multiple responses from one key. They needed to be mailed back to the company irocks in Taipei for repairing.
-* adp08's network setting has not be configured correctly.
+* adp18's and adp14's keyboards are defective products. They needed to be mailed back to the company irocks in Taipei for repairing.
 
 ## Equipment
 
@@ -65,7 +64,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
   * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
   <!--
   * Users can request personal accounts as well. Please contact Sheng-Jun Lin. 
-    * *Please tell me what username you prefer. You are free to choose. 3-8 characters is standard. If you have no preference, it is suggested to use your initials followed by your surname.*
+    * *Please tell me what username you prefer. You are free to choose. 3-8 characters are standard. If you have no preference, it is suggested to use your initials followed by your surname.*
 
     * Every user will have two personal accounts at adp00 and one of the rest computers. The personal account at adp00 is created for the SSH connections from outside of the internal wireless local area network, so please do not permanently store a lot of personal data at adp00. By contrast, the personal account at the other computer is created for storing data, running programs, etc.
 -->
