@@ -4,7 +4,7 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
 ## Latest News
 
-* adp18's and adp14's keyboards are defective products. They needed to be mailed back to the company irocks in Taipei for repairing.
+* adp18's and adp14's keyboards are defective products. They are mailed back to iRocks in Taipei for repairing.
 
 ## Equipment
 
