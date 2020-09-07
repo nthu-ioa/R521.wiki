@@ -4,11 +4,11 @@ Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
 ## Latest News
 
-* adp18's and adp14's keyboards are defective products. They are mailed back to iRocks in Taipei for repairing.
+* adp18's and adp14's keyboards are defective products. They will be mailed back to iRocks in Taipei for repairing.
 
 ## Equipment
 
-There are twenty desktop computers. Their hostname are **adp00**, **adp01**, **adp02**, ..., **adp19**.
+There are twenty desktop computers. Their hostnames are **adp00**, **adp01**, **adp02**, ..., **adp19**.
 
 Each computer has
 
@@ -28,42 +28,42 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 * All the computers connect to a Wi-Fi network whose SSID is ADP provided by the router at R521. *Users should not connect any other Wi-Fi access points.*
 
-* Each computer has a static IP in the internal wireless local area network (WLAN) under ADP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). Users can remotely log in to one of these computers with a SSH connection if users also connect to the Wi-Fi network, ADP.
+* Each computer has a static IP in the internal wireless local area network (LAN) under ADP and a public account (see [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). Users can remotely log in to one of these computers with an SSH connection if users also connect to the Wi-Fi network, ADP.
 
-| Hostname | IP           | Public account |
-|----------|--------------|----------------|
-| adp00    | 192.168.1.10 | astro00        |
-| adp01    | 192.168.1.11 | astro01        |
-| adp02    | 192.168.1.12 | astro02        |
-| adp03    | 192.168.1.13 | astro03        |
-| adp04    | 192.168.1.14 | astro04        |
-| adp05    | 192.168.1.15 | astro05        |
-| adp06    | 192.168.1.16 | astro06        |
-| adp07    | 192.168.1.17 | astro07        |
-| adp08    | 192.168.1.18 | astro08        |
-| adp09    | 192.168.1.19 | astro09        |
-| adp10    | 192.168.1.20 | astro10        |
-| adp11    | 192.168.1.21 | astro11        |
-| adp12    | 192.168.1.22 | astro12        |
-| adp13    | 192.168.1.23 | astro13        |
-| adp14    | 192.168.1.24 | astro14        |
-| adp15    | 192.168.1.25 | astro15        |
-| adp16    | 192.168.1.26 | astro16        |
-| adp17    | 192.168.1.27 | astro17        |
-| adp18    | 192.168.1.28 | astro18        |
-| adp19    | 192.168.1.29 | astro19        |
+* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can firstly log in to adp00 via SSH and then become able to reach the other computers in the LAN. 
 
-* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can firstly log in to adp00 and then become able to reach the other computers in the WLAN. 
+* Fail2ban service is running on adp00. If any connections from the hosts other than 140.114.94.\* (Institute of Astronomy), 192.168.1.\* (LAN) fail to log in five times within 10 min, their IPs will be banned. To unban these IPs, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
 
-* Fail2ban service is running on adp00. If any connections from the hosts other than 140.114.94.\*, 192.168.1.\* fail to log in five times within 10 min, their IPs will be banned. To unban these IPs, please contact Sheng-Jun Lin.
+| Hostname | Public account | LAN IP       | WAN IP       |
+|----------|----------------|--------------|--------------|
+| adp00    | astro00        | 192.168.1.10 |140.114.94.176|
+| adp01    | astro01        | 192.168.1.11 |
+| adp02    | astro02        | 192.168.1.12 |
+| adp03    | astro03        | 192.168.1.13 |
+| adp04    | astro04        | 192.168.1.14 |
+| adp05    | astro05        | 192.168.1.15 |
+| adp06    | astro06        | 192.168.1.16 |
+| adp07    | astro07        | 192.168.1.17 |
+| adp08    | astro08        | 192.168.1.18 |
+| adp09    | astro09        | 192.168.1.19 |
+| adp10    | astro10        | 192.168.1.20 |
+| adp11    | astro11        | 192.168.1.21 |
+| adp12    | astro12        | 192.168.1.22 |
+| adp13    | astro13        | 192.168.1.23 |
+| adp14    | astro14        | 192.168.1.24 |
+| adp15    | astro15        | 192.168.1.25 |
+| adp16    | astro16        | 192.168.1.26 |
+| adp17    | astro17        | 192.168.1.27 |
+| adp18    | astro18        | 192.168.1.28 |
+| adp19    | astro19        | 192.168.1.29 |
 
 ## User Policy
 
 1. Accounts
-  * Each computer has one public account. The format is "**astro##**", where "##" is the number in the computers' hostnames. For example, computer "**adp00**" has a public account "**astro00**", "**adp01**" has "**astro01**", and so forth. Please contact Sheng-Jun Lin for the passwords.
-  * A group of accounts can be created for any courses, workshops, or seminars. Please contact Sheng-Jun Lin.
+  * Each computer has one public account. The format is "**astro##**", where "##" is the number in the computer's hostname. For example, computer "**adp00**" has a public account "**astro00**", "**adp01**" has "**astro01**", and so forth. Please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact) for the passwords.
+  * A group of accounts can be created for any courses, workshops, or seminars. Please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
   <!--
-  * Users can request personal accounts as well. Please contact Sheng-Jun Lin. 
+  * Users can request personal accounts as well. Please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact). 
     * *Please tell me what username you prefer. You are free to choose. 3-8 characters are standard. If you have no preference, it is suggested to use your initials followed by your surname.*
 
     * Every user will have two personal accounts at adp00 and one of the rest computers. The personal account at adp00 is created for the SSH connections from outside of the internal wireless local area network, so please do not permanently store a lot of personal data at adp00. By contrast, the personal account at the other computer is created for storing data, running programs, etc.
@@ -78,7 +78,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 <img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="200">
 
 3. Software
-  * If you would like to install or upgrade software, please contact Sheng-Jun Lin.
+  * If you would like to install or upgrade software, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
 
 ## Software Environment
 
