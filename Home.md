@@ -33,7 +33,7 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 * If the user's computer is connected to the same Wi-Fi network (ADP), the user can remotely log in to one of these computers via an SSH connection. For example, to log in the public account on adp01 from the user's personal computer: `ssh -X astro01@192.168.1.11`.
 In addition, if the user is already using one of the computers adp00-adp19, the host IP address in the above SSH command can be replaced by the host's hostname to access one of the other computers on the LAN: `ssh -X astro01@adp01`.
 
-* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can first log in to adp00 via SSH and then be able to reach the other computers in the LAN. 
+* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can first log in to adp00 via SSH and then be able to reach the other computers on the LAN. 
 
 * Fail2ban service is running on adp00. If any connections from the hosts other than 140.114.94.\* (Institute of Astronomy), 192.168.1.\* (LAN) fail to log in five times within 10 min, their IPs will be banned. To unban these IPs, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
 
