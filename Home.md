@@ -117,7 +117,7 @@ The operating system is CentOS 7.
   * Anaconda3-2020.02
   * Two Python environments have been created, `py3` (Python 3.7) and `py2` (Python 2.7).
   * Default environment is `py3`. Users can see the prefix in the terminal prompt: `(py3) [astro00@adp00 ~]$`
-  * Switch to `py2`: `source activate py2`. Switch back to `py3`: `source activate py3`.
+  * Switch to `py2`: `conda activate py2`. Switch back to `py3`: `conda activate py3`.
   * For the installed packages, please check `conda list`.
 * [RADMC-3D](http://www.ita.uni-heidelberg.de/~dullemond/software/radmc-3d/description.html)
   * Version: 0.41
