@@ -2,10 +2,6 @@
 
 Welcome to the ADP Computer Classroom, operated by NTHU IoA.
 
-## Latest News
-
-* adp18's and adp14's keyboards are defective products. They will be mailed back to iRocks in Taipei for repairing.
-
 ## Equipment
 
 There are twenty desktop computers. Their hostnames are **adp00**, **adp01**, **adp02**, ..., **adp19**.
