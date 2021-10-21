@@ -91,7 +91,7 @@ The operating system is CentOS 7.
   * Version: 3.2.0
   * Launching command: `astroimagej`
   * Troubleshooting
-    - If the default behaviour changes without changing any settings, the reason might be that the previous user changed something. In order to get rid of the unknown changes, please close AstroImageJ and remove the user preference file: `rm ~/.astroimagej/AIJ_Prefs.txt`; then restart AstroImageJ again. The new preference file will be created.
+    - If the default behaviour changes without changing any settings, the reason might be that the previous user changed something. In order to get rid of the unknown changes, please close AstroImageJ and remove the user preference file: `rm ~/.astroimagej/AIJ_Prefs.txt`; then restart AstroImageJ again. A new preference file will be created.
     - Don't save the images in a folder whose path includes Chinese characters. Otherwise, AstroImageJ cannot open the images.
 * [Astrometry.net](http://astrometry.net/)
   * Version: 0.80
