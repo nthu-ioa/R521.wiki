@@ -92,7 +92,7 @@ The operating system is CentOS 7.
   * Launching command: `astroimagej`
   * Troubleshooting
     - If the default behaviour changes without changing any settings, the reason might be that the previous user changed something. In order to get rid of the unknown changes, please close AstroImageJ and remove the user preference file: `rm ~/.astroimagej/AIJ_Prefs.txt`; then restart AstroImageJ again. The new preference file will be created.
-    - Don't save the images in a folder whose path includes folders named in Chinese. Otherwise, AstroImageJ cannot open the images.
+    - Don't save the images in a folder whose path includes Chinese characters. Otherwise, AstroImageJ cannot open the images.
 * [Astrometry.net](http://astrometry.net/)
   * Version: 0.80
   * Launching commands: `solve-field`, etc.
@@ -125,7 +125,7 @@ The operating system is CentOS 7.
 * [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
   * A group of data analysis tools. For example, ds9, Karma, Miriad, TOPCAT, etc.
   * ds9 Troubleshooting
-    - Don't save the images in a folder whose path includes folders named in Chinese. Otherwise, ds9 cannot open the images.
+    - Don't save the images in a folder whose path includes Chinese characters. Otherwise, ds9 cannot open the images.
 * [SExtractor](https://www.astromatic.net/software/sextractor)
   * Launching command: `sex`
 * [Starlink](http://starlink.eao.hawaii.edu/starlink/rsyncStarlink)
