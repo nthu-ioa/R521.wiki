@@ -118,10 +118,10 @@ The operating system is CentOS 7.
   * Default environment is `py3`. Users can see the prefix in the terminal prompt: `(py3) [astro00@adp00 ~]$`
   * Switch to `py2`: `conda activate py2`. Switch back to `py3`: `conda activate py3`.
   * For the installed packages, please check `conda list`.
-* [RADMC-3D](http://www.ita.uni-heidelberg.de/~dullemond/software/radmc-3d/description.html)
-  * Version: 0.41
+* [RADMC-3D](https://www.ita.uni-heidelberg.de/~dullemond/software/radmc-3d/)
+  * Version: 0.41, 2.0 (currently 2.0 is only installed on adp00 and adp01)
   * Launching command: `radmc3d`
-  * The Python front-end, radmc3dPy, has been installed to two Python (Anaconda) environments, `py3` and `py2`.
+  * Users should use the `module` commands load/unload a specific version. The Python front-end, radmc3dPy, will be loaded as well.
 * [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
   * A group of data analysis tools. For example, ds9, Karma, Miriad, TOPCAT, etc.
   * ds9 Troubleshooting
