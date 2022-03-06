@@ -121,7 +121,7 @@ The operating system is CentOS 7.
 * [RADMC-3D](https://www.ita.uni-heidelberg.de/~dullemond/software/radmc-3d/)
   * Version: 0.41, 2.0 (currently 2.0 is only installed on adp00 and adp01)
   * Launching command: `radmc3d`
-  * Users should use the `module` commands load/unload a specific version. The Python front-end, radmc3dPy, will be loaded as well.
+  * Users should use the `module` commands to load/unload a specific version. The Python front-end, radmc3dPy, will be loaded as well.
 * [Scisoft8](http://www.eso.org/sci/software/scisoft/Scisoft-contents.html) 
   * A group of data analysis tools. For example, ds9, Karma, Miriad, TOPCAT, etc.
   * ds9 Troubleshooting
