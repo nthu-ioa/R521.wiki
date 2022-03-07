@@ -73,7 +73,8 @@ In addition, if the user is already using one of the computers adp00-adp19, the 
   * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator is displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
   * If the mouse runs out of power, please replace the AA battery. 
 
-<p align="center"><img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180"> <img src="https://github.com/nthu-ioa/R521/blob/master/cables.png" height="180"> <img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="180"></p>
+<p align="center"><img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180"></p>
+<p align="center"><img src="https://github.com/nthu-ioa/R521/blob/master/cables.png" height="180"> <img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="180"></p>
 
 3. Software
   * If you would like to install or upgrade software, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
