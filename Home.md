@@ -22,14 +22,14 @@ To distinguish different computers, adhesive labels written with hostnames/numbe
 
 ## Internet
 
-* All the computers connect to a Wi-Fi network whose SSID is ADP which is provided by the router in R521. *Users should not connect any other Wi-Fi access points.*
+* All the computers connect to a Wi-Fi network whose SSID is ADP which is provided by the router in R521. *Users should not connect to any other Wi-Fi access points.*
 
 * Each computer has a static IP in the internal wireless local area network (LAN) under ADP and a public account (see the below table and [User Policy](https://github.com/nthu-ioa/R521/wiki#user-policy)). 
 
-* If the user's computer is connected to the same Wi-Fi network (ADP), the user can remotely log in to one of these computers via an SSH connection. For example, to log in the public account on adp01 from the user's personal computer: `ssh -X astro01@192.168.1.11`.
+* If the user's computer is connected to the same Wi-Fi network (ADP), the user can remotely log in to one of these computers via an SSH connection. For example, to log in to the public account on adp01 from the user's personal computer: `ssh -X astro01@192.168.1.11`.
 In addition, if the user is already using one of the computers adp00-adp19, the host IP address in the above SSH command can be replaced by the host's hostname to access one of the other computers on the LAN: `ssh -X astro01@adp01`.
 
-* The computer adp00 is accessible to users from the wide area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can first log in to adp00 via SSH and then be able to reach the other computers on the LAN. 
+* The computer adp00 is accessible to users from the wide-area network (WAN) in NTHU, of which IPs are 140.114.\*.\* (the connections outside of NTHU are currently restricted). The IP of adp00 in the WAN is 140.114.94.176. If users have connected to the NTHU network, users can first log in to adp00 via SSH and then be able to reach the other computers on the LAN. 
 
 * Fail2ban service is running on adp00. If any connections from the hosts other than 140.114.94.\* (Institute of Astronomy), 192.168.1.\* (LAN) fail to log in five times within 10 min, their IPs will be banned. To unban these IPs, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
 
@@ -70,11 +70,10 @@ In addition, if the user is already using one of the computers adp00-adp19, the 
 
 2. Hardware
   * If you finish running your program and you are going to leave R521, please (1) turn off the **POWER** of the keyboard and mouse, and (2) move the computer, keyboard, and mouse back to close to the wall.
-  * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
-<img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180">
+  * The keyboard charging cables are stored in a box on the desk in the front of R521. If the "battery low" indicator is displayed on the top-right corner of the keyboard, please connect the keyboard with the cable. The other side of the charging cable can be inserted into the USB Type-A port on the computer.
+  * If the mouse runs out of power, please replace the AA battery. 
 
-  * If the mouse runs out of power, please replace the AA battery.
-<img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="200">
+<p align="center"><img src="https://github.com/nthu-ioa/R521/blob/master/keyboard.png" height="180"> <img src="https://github.com/nthu-ioa/R521/blob/master/cables.png" height="180"> <img src="https://github.com/nthu-ioa/R521/blob/master/mouse.png" height="180"></p>
 
 3. Software
   * If you would like to install or upgrade software, please contact [Sheng-Jun Lin](https://github.com/nthu-ioa/R521/wiki#contact).
